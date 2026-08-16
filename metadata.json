@@ -1,0 +1,8 @@
+{
+  "name": "FoodFunda",
+  "description": "EcoLogic Intelligence Platform for real-time food waste prevention, kitchen operations, and surplus redistribution.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
