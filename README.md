@@ -1,6 +1,8 @@
 # 🌿 FoodFunda — Autonomous Food Waste Management & Rescue Platform
 
 > 🎓 **Academic Project Disclaimer**: This platform and website were designed and developed as a **College Classroom Project** to demonstrate an innovative, technology-driven solution for institutional food waste management and community surplus redistribution.
+>
+> 🌐 **Live Website**: [https://food-funda.vercel.app/](https://food-funda.vercel.app/)
 
 ---
 
