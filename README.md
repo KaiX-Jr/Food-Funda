@@ -23,17 +23,98 @@ The platform establishes an integrated workflow between **dining facilities (mes
 
 ---
 
-## ⚙️ How It Works
+## 🧭 Comprehensive Website Architecture & Detailed Section Breakdown
+
+The platform is structured into specialized, interconnected operational modules. Here is a detailed breakdown of what each section does:
 
 ```
-[ Kitchen Prep / Dining Hall ] 
+┌────────────────────────────────────────────────────────────────────────────┐
+│                             FOODFUNDA PLATFORM                             │
+├───────────────────┬───────────────────┬───────────────────┬────────────────┤
+│ 1. Solution Radar │ 2. Kitchen Ops    │ 3. ESG Analytics  │ 4. Partners    │
+│    • Live Geo GPS │    • Tray Scanner │    • Carbon Audit │    • Verified  │
+│    • Routing HUD  │    • Batch Scaling│    • SQL ML Logs  │      Directory │
+├───────────────────┴───────────────────┴───────────────────┴────────────────┤
+│ 5. Community Rescue Feed  │ 6. Stakeholder Gateway │ 7. AI Assistant Guide │
+│    • 1-Click Meal Claims  │    • Role Portals      │    • 24/7 Smart Bot   │
+│    • Pin Location Picker  │    • Auto-Dial Code    │    • Safety Guidance  │
+└───────────────────────────┴────────────────────────┴───────────────────────┘
+```
+
+---
+
+### 1. 🌟 Solution & Live Rescue Radar (`SolutionView`)
+- **Executive Mission HUD**: Displays top-level key performance metrics (food recovery efficiency, total meals dispatched, active shelter network).
+- **Sub-Minute Geospatial Radar**: Automatically accesses device browser GPS / IP coordinates to reverse-geocode the user’s neighborhood, city, and street.
+- **Dynamic Route Calculations**: Pins the nearest accredited food banks and shelters within a 5-mile radius, calculating turn-by-turn driving durations and pickup windows in real time.
+- **Impact Showcase**: Summarizes the system’s core impact metrics for institutional administrators and culinary directors.
+
+---
+
+### 2. 🍳 Kitchen Operations & Waste Intake Scanner (`OperationsView`)
+- **Optical Tray Scanner**: Allows mess workers and chefs to capture or upload photos of finished prep pans and returned dining trays.
+- **Volumetric & Weight Analysis**: Categorizes meal items (Rice, Curries, Breads, Vegetables) and calculates estimated surplus weight in kilograms and grams.
+- **AI Batch Scaling Engine**: Computes exact recipe adjustment recommendations for upcoming shifts (e.g. *"Reduce dinner rice prep by 14.5 kg"*), cutting overprep at the source.
+- **Active Dispatch Queue**: Provides a queue of surplus food trays with safe consumption countdown timers for instant handover to logistics volunteers.
+
+---
+
+### 3. 📊 Sustainability, Carbon Telemetry & Audit (`AnalyticsView`)
+- **ESG Impact Metrics**: Continuously monitors three critical sustainability dimensions:
+  - **Meals Rescued**: Total nutritious meal portions saved from landfills.
+  - **Emissions Avoided**: Metric tons of CO2e and methane greenhouse emissions mitigated.
+  - **Budget Recovered**: Financial cost savings achieved through intelligent prep reduction.
+- **Historical Waste Trends**: Interactive visual graphs breaking down waste by meal category (Breakfast vs. Lunch vs. Dinner) and week-over-week trends.
+- **Cloud SQL Audit Database Explorer**: Provides an open inspection table of raw intake scan records, food classification tags, confidence scores, and timestamps.
+
+---
+
+### 4. 🤝 Verified Relief Partners Directory (`PartnersView`)
+- **Accredited Shelters Registry**: Comprehensive directory of registered NGOs, community kitchens, orphanages, and disaster relief centers.
+- **Live Intake Capacity Indicators**: Real-time status indicators (**High**, **Medium**, **Low**) reflecting each shelter’s storage and immediate intake capacity.
+- **Proximity Calculation**: Displays exact distance (e.g. *0.8 miles away*) calculated from the user’s live geolocation.
+- **Partner Onboarding Modal**: Enables new relief organizations to submit applications with verification documents for fast-track onboarding.
+
+---
+
+### 5. 📦 Community Surplus Rescue Feed (`CommunityView`)
+- **Surplus Food Bulletin**: An open community board where campus cafeterias, event organizers, and local eateries publish excess prepared food batches.
+- **Interactive Location Pin Picker**: When posting a listing, donors can pinpoint their exact pickup door or building entrance on an integrated map.
+- **1-Click Meal Claims & QR Verification**: Students and residents can browse available food, claim meal portions, and generate unique QR pickup tokens.
+- **Real-Time Activity Feed**: Displays a live streaming ticker of recent claims and donations across the campus network.
+
+---
+
+### 6. 🔐 Adaptive Stakeholder Gateway (`LoginView`)
+- **4 Stakeholder Profile Portals**:
+  - 🍽️ **Mess / Canteen**: Direct access to optical scanners and prep scaling.
+  - 🎓 **Community / Resident**: Fast-track access to student meal claims and bulletins.
+  - 🏢 **Food Business**: Excess commercial inventory management and tax-deductible logs.
+  - 🛡️ **Shelter / NGO**: Dispatch routing, bulk collection, and intake confirmations.
+- **Dual Authentication Modes**: Work/Organization Email alongside international Mobile Phone authentication.
+- **Location Dialing Code Detection**: Automatically selects the country dialing prefix (e.g. 🇮🇳 `+91`, 🇺🇸 `+1`, 🇬🇧 `+44`) based on GPS coordinates.
+- **Interactive Session Dropdown**: Allows logged-in users to switch profiles, navigate straight to dashboards, or securely sign out.
+
+---
+
+### 7. 🤖 AI Assistant Guide (`Chatbot`)
+- **Always-Accessible AI Guide**: Embedded floating virtual assistant accessible from any view on the website.
+- **Domain Guidance**: Answers queries regarding safe food preservation temperatures, HACCP shelf-life guidelines, nearest pickup locations, and navigation help.
+- **Vercel Serverless Integration**: Uses Google Gemini API with a zero-fail client-side knowledge engine fallback for 100% uptime.
+
+---
+
+## ⚙️ System Workflow
+
+```
+[ Dining Facility / Kitchen ]
               │
               ▼
-   (1) Optical Intake Scan ──► AI analyzes leftover volume & tray weight
+   (1) Optical Intake Scan ──► AI estimates volume & tray weight
               │
               ▼
    (2) Batch Scaling Decision 
-         ├── Overprep Prevented ──► Feedback sent to Predictive Prep AI
+         ├── Overprep Prevented ──► Feedback sent to Predictive Prep Model
          └── Surplus Available  ──► Instant listing created
               │
               ▼
@@ -45,32 +126,6 @@ The platform establishes an integrated workflow between **dining facilities (mes
               ▼
    (5) ESG & Analytics Logging ──► Records saved meals, budget recovered & avoided CO2e
 ```
-
----
-
-## 🚀 Key Functional Modules
-
-### 1. Kitchen Operations & Waste Intake Scanner
-- Allows canteen staff to log batch preparation trays and plate returns using image capture.
-- Analyzes food tray volume, estimates surplus weight in kilograms, and provides real-time recipe scaling adjustments for subsequent shifts.
-
-### 2. Predictive Prep Planning
-- Neural forecasting model that utilizes historical attendance data, academic schedules, and meal preferences to optimize daily cooking quantities and prevent overproduction upfront.
-
-### 3. Real-Time Geospatial Rescue Radar
-- Live map interface utilizing browser GPS coordinates and reverse geocoding to automatically locate nearby accredited food banks, community pantries, and shelters.
-- Computes estimated transit duration and driving routes to ensure meals are picked up within food-safety compliance windows.
-
-### 4. Community Surplus Rescue Feed
-- An open bulletin where dining halls, restaurants, and student residences can publish surplus meal batches with portion counts and expiration deadlines.
-- Enables 1-click pickup claims by verified volunteers and community partners.
-
-### 5. Sustainability & ESG Impact Telemetry
-- Aggregates daily, weekly, and monthly environmental and financial metrics:
-  - **Total Volume Rescued** (Kilograms / Tons)
-  - **Greenhouse Gas Emissions Avoided** (Metric Tons of CO2e)
-  - **Recovered Food Budget** (Financial savings from overprep reduction)
-  - **Cloud SQL Audit Database**: Complete audit trail of logged scans, rescue transfers, and operational sessions.
 
 ---
 
